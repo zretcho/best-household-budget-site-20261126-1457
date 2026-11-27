@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearth — a household budget site: track income and spending, set budgets per category, and see where the money went, all offline in your browser.">
+<title>Hearth — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#/dashboard"><span class="brand-mark" aria-hidden="true">⌂</span> Hearth</a>
+  <nav class="site-nav" aria-label="Sections">
+    <a data-route="/dashboard" href="#/dashboard">Dashboard</a>
+    <a data-route="/transactions" href="#/transactions">Transactions</a>
+    <a data-route="/budgets" href="#/budgets">Budgets</a>
+    <a data-route="/reports" href="#/reports">Reports</a>
+  </nav>
+</header>
+<main id="app" class="page"></main>
+<footer class="site-footer">
+  <p>Hearth keeps your household budget on your own device — your data never leaves this browser.</p>
+  <p><button id="reset-data" class="link-btn" type="button">Reset to the November 2026 sample household</button></p>
+</footer>
+</body>
+</html>
